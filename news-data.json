@@ -1,6 +1,6 @@
 {
-  "update_date": "2026-12-31",
-  "update_time": "13:42",
+  "update_date": "2027-01-01",
+  "update_time": "14:14",
   "categories": {
     "world": [
       {
@@ -8,8 +8,8 @@
         "content": "Dashboard aktualisiert",
         "category": "News",
         "region": "World",
-        "date": "2026-12-31",
-        "time": "13:42",
+        "date": "2027-01-01",
+        "time": "14:14",
         "source": "News",
         "url": "https://news.de",
         "is_hot": false
